@@ -1,4 +1,4 @@
-# TradeScope 0.8.0
+# TradeScope 0.9.0
 
 Browser-based charting workspace for manual technical analysis. No broker execution, automated trading, Buy/Sell signals or copy trading.
 
@@ -23,6 +23,12 @@ Browser-based charting workspace for manual technical analysis. No broker execut
 - Robust independent live streams for secondary charts.
 - US equities and TASE data adapters, symbol master/search, licensing/entitlements and delayed/live labels.
 - Server-side persistence, account sync, data-provider abstraction and automated browser test suite.
+
+## Changes in 0.9.0
+- Long / Short position tools: entry, stop and target zones with % and risk/reward; handles move entry, stop, target and the right edge. Manual drawing aid only, no orders and no signals.
+- Fixed Range Volume Profile: volume by price over a chosen time range (30 bins, up/down split, POC, 70% value area). Volume of each candle is spread evenly across its high-low range (approximation from candles, not tick data).
+- Long history: scrolling left loads older candles (Binance `endTime`, Alpaca `end`) in pages of 1000.
+- Ctrl/⌘ + drag on an object copies it; Ctrl+C / Ctrl+V copy and paste (also to another ticker).
 
 ## Changes in 0.8.0 (TradingView-style drawing)
 - New drawing engine on a canvas layer above the chart: the shape is visible and follows the cursor from the first point (press-drag-release, or click-move-click).
