@@ -1,4 +1,4 @@
-# TradeScope 0.5.4
+# TradeScope 0.6.0
 
 Browser-based charting workspace for manual technical analysis. No broker execution, automated trading, Buy/Sell signals or copy trading.
 
@@ -20,10 +20,16 @@ Browser-based charting workspace for manual technical analysis. No broker execut
 - Drawings, alerts and preferences are local to this browser/device. No cloud synchronization exists.
 
 ## Known limitations (not yet implemented)
-- Drawing selection, drag-to-move and deletion of an individual drawing (only whole-symbol clear is available).
 - Robust independent live streams for secondary charts.
 - US equities and TASE data adapters, symbol master/search, licensing/entitlements and delayed/live labels.
 - Server-side persistence, account sync, data-provider abstraction and automated browser test suite.
+
+## Changes in 0.6.0 (drawing tools)
+- Fixed: trend lines and Fibonacci could never be completed in 0.5.x (second click was unreachable) and trend data used `price` instead of `value`.
+- Click a drawing to select it (highlighted blue); drag to move; drag a trend/Fibonacci endpoint to reshape.
+- Delete selected object with the toolbar button or Delete/Backspace; Esc cancels drawing mode / selection.
+- Undo/Redo covers add, move and delete. Markup is saved per ticker in this browser and restored on reload.
+- Drawings are rendered separately from indicators, so live ticks no longer redraw them.
 
 ## Changes in 0.5.4
 - Fixed: the chart never loaded data in 0.5.3 (main chart header lost its `chartTitle`/`chartHint` ids after layout rebuild, causing a TypeError before candles were drawn).
