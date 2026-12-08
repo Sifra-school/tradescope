@@ -2,6 +2,10 @@
 
 Browser-based charting workspace for manual technical analysis. No broker execution, automated trading, Buy/Sell signals or copy trading.
 
+## Что нового в 1.3.1 — сохранность разметки
+- Если терминал открыт в нескольких вкладках, они больше не затирают разметку друг друга: изменения из одной вкладки сразу появляются в другой.
+- Автоматическая «История разметки» (меню ⋯): копии при удалении объектов, при открытии терминала и каждые 3 минуты работы; восстановление в один клик.
+
 ## Что нового в 1.3.0 — индикаторы и типы графика
 - 27 новых индикаторов. На графике: EMA 200, SMA 50/200, WMA, Hull MA, VWMA, Keltner, Donchian, Envelope, Supertrend, Parabolic SAR, Pivot Points, ZigZag, профиль объёма видимой области (POC и зона 70%). Отдельной панелью: ADX/DMI, CCI, OBV, MFI, Williams %R, ROC, Momentum, Chaikin MF, Stoch RSI, Aroon, TRIX, Awesome Oscillator, BB Width.
 - 6 новых типов графика: базовая линия, ступенчатая линия, Ренко, линейный прорыв, Каги, крестики-нолики (шаг считается автоматически по ATR 14).
