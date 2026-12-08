@@ -1,4 +1,4 @@
-# TradeScope 0.6.0
+# TradeScope 0.6.1
 
 Browser-based charting workspace for manual technical analysis. No broker execution, automated trading, Buy/Sell signals or copy trading.
 
@@ -23,6 +23,11 @@ Browser-based charting workspace for manual technical analysis. No broker execut
 - Robust independent live streams for secondary charts.
 - US equities and TASE data adapters, symbol master/search, licensing/entitlements and delayed/live labels.
 - Server-side persistence, account sync, data-provider abstraction and automated browser test suite.
+
+## Changes in 0.6.1
+- Fixed: clicking a pair in the side list did nothing (no handler).
+- Favorites: ☆ next to the ticker adds/removes it; the side list is your favorites, saved in this browser.
+- Mobile: the indicators/drawing toolbar is one horizontally scrollable row.
 
 ## Changes in 0.6.0 (drawing tools)
 - Fixed: trend lines and Fibonacci could never be completed in 0.5.x (second click was unreachable) and trend data used `price` instead of `value`.
