@@ -1,4 +1,4 @@
-# TradeScope 0.5.3 (connection diagnostics)
+# TradeScope 0.5.4
 
 Browser-based charting workspace for manual technical analysis. No broker execution, automated trading, Buy/Sell signals or copy trading.
 
@@ -25,5 +25,14 @@ Browser-based charting workspace for manual technical analysis. No broker execut
 - US equities and TASE data adapters, symbol master/search, licensing/entitlements and delayed/live labels.
 - Server-side persistence, account sync, data-provider abstraction and automated browser test suite.
 
+## Changes in 0.5.4
+- Fixed: the chart never loaded data in 0.5.3 (main chart header lost its `chartTitle`/`chartHint` ids after layout rebuild, causing a TypeError before candles were drawn).
+- Fixed: CSV export joined rows with a literal `\n` instead of a newline.
+- Fixed: secondary charts (2/4 layouts) now show volume.
+- Fixed: indicators/oscillators are no longer rebuilt on every WebSocket tick (throttled to once per 2 s, immediately on a new candle).
+- Fixed: "Object is disposed" errors from stale resize observers after layout changes.
+- Added `sw.js` (network-first app shell cache; market data is never cached), PNG icons for Android install.
+- Lightweight Charts 4.2.2 is now bundled in `lib/` (Apache 2.0, see `lib/LICENSE-lightweight-charts.txt`) instead of a CDN.
+
 ## Run / publish
-Serve this directory over HTTPS or localhost. For GitHub Pages, put `index.html`, `manifest.webmanifest`, `sw.js` and `icon.svg` directly in the published root. The Lightweight Charts library is loaded from a CDN, so the chart requires internet access even if the shell is cached for offline launch.
+Serve this directory over HTTPS or localhost. Published with GitHub Pages from the `main` branch root. Previous versions are kept as git tags (`v0.5.3`, `v0.5.4`, ...).
