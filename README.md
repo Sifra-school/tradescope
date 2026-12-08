@@ -1,4 +1,4 @@
-# TradeScope 0.7.0
+# TradeScope 0.8.0
 
 Browser-based charting workspace for manual technical analysis. No broker execution, automated trading, Buy/Sell signals or copy trading.
 
@@ -23,6 +23,14 @@ Browser-based charting workspace for manual technical analysis. No broker execut
 - Robust independent live streams for secondary charts.
 - US equities and TASE data adapters, symbol master/search, licensing/entitlements and delayed/live labels.
 - Server-side persistence, account sync, data-provider abstraction and automated browser test suite.
+
+## Changes in 0.8.0 (TradingView-style drawing)
+- New drawing engine on a canvas layer above the chart: the shape is visible and follows the cursor from the first point (press-drag-release, or click-move-click).
+- Tools (left toolbar): trend line, ray, extended line, horizontal line, horizontal ray, vertical line, rectangle, Fibonacci retracement, ruler (price/% /bars, temporary).
+- Magnet (snap to candle O/H/L/C), "keep tool" lock, per-object colour, width and dash, price labels on the axis, handles to reshape, drag to move, Delete/Esc.
+- Points can be placed in the empty area to the right of the last candle (future).
+- Touch: drawing and dragging work on phones (page does not scroll while drawing).
+- Undo/Redo (Ctrl+Z / Ctrl+Y) for add, move, restyle, delete, clear.
 
 ## Changes in 0.7.0 (US stocks via Alpaca)
 - "Акции" tab: US stocks (NASDAQ/NYSE) through Alpaca Market Data, free Basic plan, `feed=iex`.
