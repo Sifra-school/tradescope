@@ -1,6 +1,11 @@
-# TradeScope 1.0.0
+# TradeScope 1.1.0
 
 Browser-based charting workspace for manual technical analysis. No broker execution, automated trading, Buy/Sell signals or copy trading.
+
+## Что нового в 1.1.0
+- Три языка интерфейса: русский, English, עברית (иврит — справа налево). Переключатель в меню ⋯ (на широком экране — ещё и в шапке). Выбор запоминается; при первом входе язык берётся из браузера.
+- У каждого окна в режимах 2 и 4 графика — свой таймфрейм (или «как основной»). Выбор и раскладка окон запоминаются.
+- Шкала времени подписывается на выбранном языке.
 
 ## Included
 - Binance spot USDT market catalog (loaded dynamically from `exchangeInfo`).

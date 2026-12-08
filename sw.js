@@ -1,7 +1,7 @@
 // TradeScope service worker: кэширует только оболочку приложения.
 // Котировки (Binance и др.) никогда не кэшируются — только сеть.
-const CACHE = 'tradescope-shell-v1.0.0';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './lib/lightweight-charts.standalone.production.js'];
+const CACHE = 'tradescope-shell-v1.1.0';
+const SHELL = ['./', './index.html', './i18n.js', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './lib/lightweight-charts.standalone.production.js'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
