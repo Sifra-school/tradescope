@@ -1,4 +1,4 @@
-# TradeScope 0.9.0
+# TradeScope 1.0.0
 
 Browser-based charting workspace for manual technical analysis. No broker execution, automated trading, Buy/Sell signals or copy trading.
 
@@ -10,7 +10,8 @@ Browser-based charting workspace for manual technical analysis. No broker execut
 - Browser-local workspace persistence, installable PWA shell and an in-app Binance REST/WebSocket diagnostic check.
 
 ## Data truth and scope
-- Only Binance spot symbols are supported by the current data adapter. The catalog is not all crypto assets, all exchanges, or derivatives.
+- Crypto: Binance spot symbols; if Binance is unreachable from the network (for example HTTP 451), the same USDT pair is loaded from OKX public market data and labelled OKX.
+- Only Binance/OKX spot symbols are supported by the current crypto adapter. The catalog is not all crypto assets, all exchanges, or derivatives.
 - US equities: Alpaca free plan (IEX only). Tel Aviv Stock Exchange (TASE) is not connected yet: EODHD does not allow browser (CORS) requests, a small proxy is required.
 - The app must show LIVE only after the Binance WebSocket handshake succeeds. REST history/snapshots alone are not a live stream.
 - Binance public endpoints may be unavailable or rate-limited in some regions/networks. A WebSocket reconnect is attempted with capped exponential backoff.
@@ -20,9 +21,21 @@ Browser-based charting workspace for manual technical analysis. No broker execut
 - Drawings, alerts and preferences are local to this browser/device. No cloud synchronization exists.
 
 ## Known limitations (not yet implemented)
-- Robust independent live streams for secondary charts.
+- Secondary charts refresh every 20 s from REST, not from a dedicated live stream.
 - US equities and TASE data adapters, symbol master/search, licensing/entitlements and delayed/live labels.
 - Server-side persistence, account sync, data-provider abstraction and automated browser test suite.
+
+## Changes in 1.0.0
+- New interface: one-row header (symbol, timeframes, chart type, scale, indicators, Replay, layout, data status), chart fills the window height, OHLC legend and indicator chips on the chart, right panel with tabs (Lists, Objects, Alerts), menu "⋯" for rarely used actions. Phone: bottom tab bar, drawing tools behind the ✏ button.
+- Drawing like TradingView: Shift snaps lines to 0/45/90°, makes a square rectangle and locks the axis when dragging an object; Ctrl/Cmd temporarily toggles the magnet; Ctrl+drag copies.
+- New tools: parallel channel, Fibonacci extension, price range, text, callout. Objects list with type filter, note search and all-tickers journal; notes, lock, hide, double-click edit.
+- OKX fallback for crypto (REST + WebSocket), chart types (candles, hollow, bars, Heikin Ashi, line, area), log and percent scale.
+- Indicator settings (periods, Bollinger width, MACD 12/26/9 with histogram), oscillator panes aligned and scrolled with the main chart.
+- Bar Replay (pick a candle, play/step/speed), go to date (loads older history as needed).
+- 2–4 charts: own ticker per window, synchronised time range and crosshair.
+- Several watchlists with prices and 24 h change, filter "price near my line".
+- Alerts on lines (horizontal, trend, ray, extended), toast, sound and trigger log; price alerts also checked for list tickers in the background while the app is open.
+- Export/import of drawings, lists, alerts and settings to a JSON file (API keys are never exported).
 
 ## Changes in 0.9.0
 - Long / Short position tools: entry, stop and target zones with % and risk/reward; handles move entry, stop, target and the right edge. Manual drawing aid only, no orders and no signals.
