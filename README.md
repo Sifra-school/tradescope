@@ -1,4 +1,4 @@
-# TradeScope 0.6.1
+# TradeScope 0.7.0
 
 Browser-based charting workspace for manual technical analysis. No broker execution, automated trading, Buy/Sell signals or copy trading.
 
@@ -11,7 +11,7 @@ Browser-based charting workspace for manual technical analysis. No broker execut
 
 ## Data truth and scope
 - Only Binance spot symbols are supported by the current data adapter. The catalog is not all crypto assets, all exchanges, or derivatives.
-- The application does not currently connect US equities (NASDAQ/NYSE) or Tel Aviv Stock Exchange (TASE).
+- US equities: Alpaca free plan (IEX only). Tel Aviv Stock Exchange (TASE) is not connected yet: EODHD does not allow browser (CORS) requests, a small proxy is required.
 - The app must show LIVE only after the Binance WebSocket handshake succeeds. REST history/snapshots alone are not a live stream.
 - Binance public endpoints may be unavailable or rate-limited in some regions/networks. A WebSocket reconnect is attempted with capped exponential backoff.
 - Volume is the volume field returned by Binance spot klines, denominated in the candle's base asset (not quote-currency turnover).
@@ -23,6 +23,15 @@ Browser-based charting workspace for manual technical analysis. No broker execut
 - Robust independent live streams for secondary charts.
 - US equities and TASE data adapters, symbol master/search, licensing/entitlements and delayed/live labels.
 - Server-side persistence, account sync, data-provider abstraction and automated browser test suite.
+
+## Changes in 0.7.0 (US stocks via Alpaca)
+- "Акции" tab: US stocks (NASDAQ/NYSE) through Alpaca Market Data, free Basic plan, `feed=iex`.
+- History: Alpaca bars (split-adjusted), up to 1000 bars per timeframe. Live: Alpaca IEX WebSocket trades update the last candle.
+- Data truth: IEX is a single exchange — real trades in real time, but only part of total US volume. Status shows "Alpaca IEX · LIVE", never full-market LIVE. Volume is IEX volume.
+- Free plan allows one WebSocket connection per account: a second tab/device shows an explicit message.
+- Ticker search from Alpaca assets list (NASDAQ, NYSE, ARCA, AMEX, BATS).
+- Keys are entered in "Источники данных" and stored only in this browser's localStorage; they are never in the repository.
+- Daily/weekly/monthly live updates only modify the last loaded candle.
 
 ## Changes in 0.6.1
 - Fixed: clicking a pair in the side list did nothing (no handler).
