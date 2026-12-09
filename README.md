@@ -2,9 +2,9 @@
 
 Browser-based charting workspace for manual technical analysis. No broker execution, automated trading, Buy/Sell signals or copy trading.
 
-## Что нового в 2.6.2
+## Что нового в 2.6.3
 
-- Столбики объёма внизу графика теперь скрыты по умолчанию. Включить: «Ещё → Объём под графиком».
+- Столбики объёма внизу графика снова видны по умолчанию. Скрыть или показать: «Ещё → Объём под графиком».
 
 ## Что нового в 2.6.1 — исправления
 
