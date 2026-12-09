@@ -2,6 +2,12 @@
 
 Browser-based charting workspace for manual technical analysis. No broker execution, automated trading, Buy/Sell signals or copy trading.
 
+## Что нового в 2.2.0 — индикаторы и таймер свечи
+- Индикаторов стало 71 (было 38). На графике цены: DEMA, TEMA, KAMA, ALMA, LSMA, SMMA, McGinley, Chandelier Exit, Alligator, Fractals.
+- Отдельной панелью: Std Dev, Hist. Volatility, Ultimate Osc., Coppock, KST, DPO, Elder Force, Ease of Movement, Accum/Dist, PVT, Volume Osc., Choppiness, Vortex, Mass Index, Fisher Transform, RVI, Bollinger %B, Chande MO, TSI, PPO.
+- Индикаторы со старшего таймфрейма: EMA, SMA и RSI с любого ТФ (выбирается в ⚙). Берутся только закрытые свечи старшего ТФ, без заглядывания вперёд.
+- Таймер до закрытия свечи под ценой на шкале справа, как в TradingView. Включается и выключается в меню «Ещё → График».
+
 ## Что нового в 2.1.0 — бэктест
 - Ручной бэктест в Replay: «Купить» / «Продать» открывают позицию со стопом (SL, % от входа) и целью (TP, в R); на графике появляется объект Long/Short, его стоп и цель можно двигать. Позиция закрывается сама, когда свеча задевает стоп или цель (если обе — засчитывается стоп; при гэпе — по цене открытия).
 - Таймфрейм можно менять, не выходя из Replay: история показывается только до текущего момента, будущее не подглядывается.
