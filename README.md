@@ -2,6 +2,15 @@
 
 Browser-based charting workspace for manual technical analysis. No broker execution, automated trading, Buy/Sell signals or copy trading.
 
+## Что нового в 2.3.0 — инструменты рисования
+- Инструментов стало 73 (было 42).
+- Линии: инфо-линия (изменение, %, свечи, угол), линия с углом, разъединённый канал, плоский верх/низ, вилы Шиффа и модифицированные вилы Шиффа, путь со стрелкой.
+- Фибоначчи и Ганн: круги и дуги Фибоначчи, канал Фибоначчи, временное расширение Фибоначчи, коробка Ганна, квадрат Ганна.
+- Паттерны: Cypher, «Три движения», «Треугольник».
+- Фигуры: круг, повёрнутый прямоугольник, дуга, кривая, двойная кривая.
+- Текст и метки: заметка-стикер, комментарий-облачко, указатель с подписью, флажок, заметка с ценой.
+- Измерения: прогноз (цель, %, свечи, дата), проекция движения, шаблон баров (копия участка графика), синусоида, временные циклы.
+
 ## Что нового в 2.2.0 — индикаторы и таймер свечи
 - Индикаторов стало 71 (было 38). На графике цены: DEMA, TEMA, KAMA, ALMA, LSMA, SMMA, McGinley, Chandelier Exit, Alligator, Fractals.
 - Отдельной панелью: Std Dev, Hist. Volatility, Ultimate Osc., Coppock, KST, DPO, Elder Force, Ease of Movement, Accum/Dist, PVT, Volume Osc., Choppiness, Vortex, Mass Index, Fisher Transform, RVI, Bollinger %B, Chande MO, TSI, PPO.
